@@ -79,6 +79,22 @@ header .btn{min-height:40px;padding:0 16px;font-size:14px}
 </div></section>
 
 <style>
+.vd{background:var(--card);border-bottom:1px solid var(--line)}
+.vd .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.vd video{width:100%;max-width:380px;aspect-ratio:9/16;border-radius:14px;background:#163A31;justify-self:center;box-shadow:18px 18px 0 var(--gold);display:block}
+.vd p{color:var(--mut);max-width:52ch}
+@media(max-width:760px){.vd .w{grid-template-columns:1fr}.vd video{max-width:300px}}
+</style>
+<section class="vd" id="video"><div class="w">
+<div>
+<h2 data-en="Al-Muhaini in 25 seconds">المحيني في 25 ثانية</h2>
+<p data-en="A quick look at our practice areas, our founder, and how to reach us.">نظرة سريعة على مجالات الممارسة والمؤسس، وطريقة التواصل معنا.</p>
+<a class="btn p" href="https://wa.me/966555795972" data-en="Message us on WhatsApp">تواصل عبر واتساب</a>
+</div>
+<video src="Al-Muhaini-Video.mp4" poster="Al-Muhaini-Video-poster.jpg" controls playsinline preload="metadata"></video>
+</div></section>
+
+<style>
 .ab .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px;align-items:center}
 .ab p{color:var(--mut);margin:0 0 16px;max-width:62ch}
 .pf{background:var(--g);color:var(--iv);border-radius:10px;padding:32px 30px;display:grid;gap:14px;justify-items:start}
